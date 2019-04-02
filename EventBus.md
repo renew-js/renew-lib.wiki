@@ -1,0 +1,1 @@
+diagram-js EventBus returns the return value of the last called listener.
